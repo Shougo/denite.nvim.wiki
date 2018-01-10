@@ -18,3 +18,4 @@ Repo | Description
 [rafi/vim-denite-session](https://github.com/rafi/vim-denite-session) | Browse and open sessions
 [rafi/vim-denite-z](https://github.com/rafi/vim-denite-z) | Filter and browse Z (jump around) data file
 [hatanakay/vim-denite-z](https://github.com/hatanakay/vim-denite-z) | Simple list of Z directories
+[lambdalisue/session.vim](https://github.com/lambdalisue/session.vim) | Simple session management plugin
