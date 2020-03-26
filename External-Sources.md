@@ -19,3 +19,4 @@ Repo | Description
 [rafi/vim-denite-z](https://github.com/rafi/vim-denite-z) | Filter and browse Z (jump around) data file
 [hatanakay/vim-denite-z](https://github.com/hatanakay/vim-denite-z) | Simple list of Z directories
 [lambdalisue/session.vim](https://github.com/lambdalisue/session.vim) | Simple session management plugin
+[viniarck/tmuxdir.nvim](https://github.com/viniarck/tmuxdir.nvim) | Tmux session workspace plugin
